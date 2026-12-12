@@ -265,6 +265,9 @@
     "titleTranslate": {
       "zh-Hans": [
         "拉面赤猫 第二季"
+      ],
+      "en": [
+        "赤猫拉面 第二季"
       ]
     },
     "type": "tv",
@@ -372,7 +375,9 @@
     "title": "赤ずきん、旅の途中で死体と出会う。",
     "titleTranslate": {
       "zh-Hans": [
-        "小红帽，在旅途中遇见尸体"
+        "小红帽，在旅途中遇见尸体",
+        "小红帽、在旅途中偶遇尸体。",
+        "小红帽在旅行中遇见了……"
       ]
     },
     "type": "tv",
@@ -394,6 +399,9 @@
     "titleTranslate": {
       "zh-Hans": [
         "游戏世界转生〈地职〉～玩家从〈New Game〉游玩【地下城就职指南】～"
+      ],
+      "zh-Hant": [
+        "遊戲世界轉生〈地職〉 ~玩家從〈New Game〉遊玩【地下城就職指南】~"
       ]
     },
     "type": "tv",
@@ -481,6 +489,9 @@
       ],
       "zh-Hans": [
         "离巢的魔王城"
+      ],
+      "zh-Hant": [
+        "啟程的魔王城"
       ]
     },
     "type": "tv",
@@ -543,7 +554,8 @@
     "title": "マッシュル-MASHLE- 三魔対争神覚者最終試験編",
     "titleTranslate": {
       "zh-Hans": [
-        "物理魔法使马修 三魔对争神觉者最终试验篇"
+        "物理魔法使马修 三魔对争神觉者最终试验篇",
+        "物理魔法使马修 第三季"
       ]
     },
     "type": "tv",
@@ -649,6 +661,9 @@
     "titleTranslate": {
       "zh-Hans": [
         "在遍地都是丧尸的世界里唯独我不被袭击"
+      ],
+      "zh-Hant": [
+        "末日孤雄"
       ]
     },
     "type": "tv",
@@ -725,6 +740,189 @@
       {
         "site": "bangumi",
         "id": "668211"
+      }
+    ]
+  },
+  {
+    "title": "ムルシエラゴ",
+    "titleTranslate": {
+      "zh-Hans": [
+        "蝙蝠杀手"
+      ],
+      "zh-Hant": [
+        "蝙蝠殺手"
+      ]
+    },
+    "type": "tv",
+    "lang": "ja",
+    "officialSite": "https://murcielago-anime.com/",
+    "begin": "2027-01-09T13:30:00.000Z",
+    "broadcast": "R/2027-01-09T13:30:00.000Z/P7D",
+    "end": "",
+    "comment": "",
+    "sites": [
+      {
+        "site": "bangumi",
+        "id": "665415"
+      }
+    ]
+  },
+  {
+    "title": "シャングリラ・フロンティア～クソゲーハンター、神ゲーに挑まんとす～ 3rd season",
+    "titleTranslate": {
+      "zh-Hans": [
+        "香格里拉·弗陇提亚～屎作猎人向神作发起挑战～ 第三季",
+        "香格里拉边境~粪作猎人向神作游戏发起挑战~ 第三季",
+        "香格里拉・开拓异境～粪作猎手挑战神作～ 第三季",
+        "香格里拉边境 第三季"
+      ],
+      "en": [
+        "Shangri-La Frontier: Kusogee Hunter, Kamige ni Idoman to Su Season 3",
+        "Shangri-La Frontier Season 3"
+      ],
+      "zh-Hant": [
+        "香格里拉・開拓異境～糞作獵手挑戰神作～ 第三季",
+        "香格里拉·開拓異境～糞作獵手挑戰神作～第3季",
+        "香格里拉·開拓異境～糞作獵手挑戰神作～ 第三季"
+      ]
+    },
+    "type": "tv",
+    "lang": "ja",
+    "officialSite": "https://anime.shangrilafrontier.com/",
+    "begin": "2027-01-10T08:00:00.000Z",
+    "broadcast": "R/2027-01-10T08:00:00.000Z/P7D",
+    "end": "",
+    "comment": "",
+    "sites": [
+      {
+        "site": "bangumi",
+        "id": "548905"
+      }
+    ]
+  },
+  {
+    "title": "ワンパンマン(第3期第2クール)",
+    "titleTranslate": {
+      "titleTranslate": {
+        "zh-Hans": [
+          "一拳超人 第三季 第2部分"
+        ],
+        "zh-Hant": [
+          "一拳超人 第三季 第2部分"
+        ]
+      }
+    },
+    "type": "tv",
+    "lang": "ja",
+    "officialSite": "http://onepunchman-anime.net/",
+    "begin": "2027-01-09T14:00:00.000Z",
+    "broadcast": "R/2027-01-09T14:00:00.000Z/P7D",
+    "end": "",
+    "comment": "",
+    "sites": [
+      {
+        "site": "bangumi",
+        "id": "618527"
+      }
+    ]
+  },
+  {
+    "title": "異世界でチート能力を手にした俺は、現実世界をも無双する～レベルアップは人生を変えた～ 2nd Season",
+    "titleTranslate": {
+      "zh-Hans": [
+        "在异世界获得超强能力的我，在现实世界照样无敌～等级提升改变人生命运～ 第二季"
+      ],
+      "zh-Hant": [
+        "在異世界獲得超強能力的我，在現實世界照樣無敵～等級提升改變人生命運～ 第二季",
+        "在異世界獲得超強能力的我，在現實世界照樣無敵～等級提升改變人生命運～ S2"
+      ]
+    },
+    "type": "tv",
+    "lang": "ja",
+    "officialSite": "https://www.iseleve.com/",
+    "begin": "2027-01-12T15:30:00.000Z",
+    "broadcast": "R/2027-01-12T15:30:00.000Z/P7D",
+    "end": "",
+    "comment": "",
+    "sites": [
+      {
+        "site": "bangumi",
+        "id": "638290"
+      }
+    ]
+  },
+  {
+    "title": "ザ・ファブル(第2期)",
+    "titleTranslate": {
+      "zh-Hans": [
+        "杀手寓言 第二季"
+      ],
+      "zh-Hant": [
+        "殺手寓言 第二季"
+      ],
+      "en": [
+        "The Fable Season 2"
+      ]
+    },
+    "type": "tv",
+    "lang": "ja",
+    "officialSite": "https://www.vap.co.jp/the-fable-anime/",
+    "begin": "2027-01-09T15:55:00.000Z",
+    "broadcast": "R/2027-01-09T15:55:00.000Z/P7D",
+    "end": "",
+    "comment": "",
+    "sites": [
+      {
+        "site": "bangumi",
+        "id": "639020"
+      }
+    ]
+  },
+  {
+    "title": "ふつつかな悪女ではございますが～雛宮蝶鼠とりかえ伝～(第2クール)",
+    "titleTranslate": {
+      "zh-Hans": [
+        "恶女不才，请多关照 ～雏宫蝶鼠换身传～第2部分",
+        "虽然我是不完美恶女 ～雏宫蝶鼠替换传～ 第2部分",
+        "我是不才恶女 ～雏宫蝶鼠互换传～ 第2部分"
+      ],
+      "zh-Hant": [
+        "我是不才惡女～雛宮蝶鼠互換傳～ 第2部分",
+        "我是不才惡女 第2部分"
+      ]
+    },
+    "type": "tv",
+    "lang": "ja",
+    "officialSite": "https://futsutsuka.net/",
+    "begin": "2026-01-10T14:45:00.000Z",
+    "broadcast": "R/2026-01-10T14:45:00.000Z/P7D",
+    "end": "",
+    "comment": "",
+    "sites": [
+      {
+        "site": "bangumi",
+        "id": "705345"
+      }
+    ]
+  },
+  {
+    "title": "ヒストリエ",
+    "titleTranslate": {
+      "zh-Hans": [
+        "历史之眼"
+      ]
+    },
+    "type": "tv",
+    "lang": "ja",
+    "officialSite": "https://www.historie.info/",
+    "begin": "2026-01-07T16:23:00.000Z",
+    "broadcast": "R/2026-01-07T16:23:00.000Z/P7D",
+    "end": "",
+    "comment": "",
+    "sites": [
+      {
+        "site": "bangumi",
+        "id": "619074"
       }
     ]
   }
