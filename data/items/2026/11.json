@@ -138,8 +138,8 @@
     "lang": "ja",
     "officialSite": "https://foolnight.com",
     "begin": "2026-11-25T16:00:00.000Z",
-    "broadcast": "",
-    "end": "",
+    "broadcast": "R/2026-11-25T16:00:00.000Z/P0D",
+    "end": "2026-11-25T16:00:00.000Z",
     "comment": "",
     "sites": [
       {
@@ -196,6 +196,30 @@
       {
         "site": "bangumi",
         "id": "448623"
+      },
+      {
+        "site": "danime",
+        "id": "29294",
+        "begin": "2026-11-19T16:00:00.000Z",
+        "broadcast": "R/2026-11-19T16:00:00.000Z/P7D"
+      },
+      {
+        "site": "unext",
+        "id": "SID0316456",
+        "begin": "2026-11-19T16:00:00.000Z",
+        "broadcast": "R/2026-11-19T16:00:00.000Z/P7D"
+      },
+      {
+        "site": "abema",
+        "id": "54-130",
+        "begin": "",
+        "broadcast": ""
+      },
+      {
+        "site": "prime",
+        "id": "B0HLDPZSJJ",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   }
