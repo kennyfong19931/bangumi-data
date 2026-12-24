@@ -95,6 +95,11 @@ jobs:
         working-directory: ./helper
         run: npx bdh cleanup abema
 
+      - name: Cleanup disneyplus
+        continue-on-error: true
+        working-directory: ./helper
+        run: npx bdh cleanup disneyplus
+
       - name: Commit changes
         id: commit-changes
         uses: stefanzweifel/git-auto-commit-action@v7

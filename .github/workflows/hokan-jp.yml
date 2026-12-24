@@ -94,6 +94,11 @@ jobs:
         working-directory: ./helper
         run: npx bdh hokan abema
 
+      - name: Hokan disneyplus
+        continue-on-error: true
+        working-directory: ./helper
+        run: npx bdh hokan disneyplus
+
       - name: Edit .gitignore
         working-directory: ./bangumi-data
         run: sed -i '/^data\/items\/0000$/d' .gitignore
