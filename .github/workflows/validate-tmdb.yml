@@ -1,7 +1,5 @@
 name: validate tmdb
 on:
-  schedule:
-    - cron: '0 1 * * 5'
   workflow_dispatch:
 
 jobs:

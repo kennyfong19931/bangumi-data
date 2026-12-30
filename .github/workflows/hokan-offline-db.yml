@@ -1,7 +1,5 @@
 name: hokan offline-db
 on:
-  schedule:
-    - cron: '0 22 * * 4'
   workflow_dispatch:
 
 jobs:
