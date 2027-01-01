@@ -561,6 +561,13 @@
         "id": "83134734",
         "begin": "2026-09-19T16:00:00.000Z",
         "broadcast": "R/2026-09-19T16:00:00.000Z/P7D"
+      },
+      {
+        "site": "muse_hk",
+        "id": "PLuxqoToY7UcjhXd9e2Y3a0Mlbn_NyaLeQ",
+        "url": "https://www.youtube.com/watch?v=_HPRvs_VNf4",
+        "begin": "2027-01-01T16:00:00.000Z",
+        "broadcast": ""
       }
     ]
   },

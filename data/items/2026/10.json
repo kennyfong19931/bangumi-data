@@ -6161,7 +6161,7 @@
     "officialSite": "https://kanojo-no-tomodachi.deregula.com/",
     "begin": "2026-10-04T16:05:00.000Z",
     "broadcast": "R/2026-10-04T16:05:00.000Z/P7D",
-    "end": "",
+    "end": "2026-12-20T16:05:00.000Z",
     "comment": "",
     "sites": [
       {
@@ -7386,6 +7386,12 @@
       {
         "site": "anidb",
         "id": "20375"
+      },
+      {
+        "site": "youtube",
+        "id": "PLX-grUkWc51E",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
